@@ -27,7 +27,7 @@ export default function Testimonials() {
           >
             Ils tradent avec méthode · Testimonials
           </div>
-          <h2 style={{ fontSize: 40, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.05, margin: 0, color: '#ffffff' }}>
+          <h2 style={{ fontSize: 40, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.05, margin: 0, color: 'var(--text)' }}>
             Épinglé au tableau.
           </h2>
         </div>
@@ -42,7 +42,7 @@ export default function Testimonials() {
                 top: t.top,
                 left: t.left,
                 width: 300,
-                background: '#191919',
+                background: 'var(--surface-2)',
                 border: '1px solid rgba(255,255,255,0.08)',
                 borderRadius: 16,
                 boxShadow: 'rgba(0,0,0,0.8) 0px 0px 44px 0px',
@@ -60,22 +60,22 @@ export default function Testimonials() {
                   width: 14,
                   height: 14,
                   borderRadius: '50%',
-                  background: '#4ebe96',
+                  background: 'var(--brand)',
                   boxShadow: '0 0 12px rgba(78,190,150,0.6)',
                 }}
               />
-              <p style={{ fontSize: 15, lineHeight: 1.5, color: '#ffffff', margin: '6px 0 0' }}>{t.quote}</p>
+              <p style={{ fontSize: 15, lineHeight: 1.5, color: 'var(--text)', margin: '6px 0 0' }}>{t.quote}</p>
               <div style={{ display: 'flex', alignItems: 'center', gap: 11, marginTop: 18 }}>
                 <div
                   style={{
                     width: 36,
                     height: 36,
                     borderRadius: '50%',
-                    background: '#242424',
+                    background: 'var(--surface-3)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#cccccc',
+                    color: 'var(--slate-300)',
                     fontSize: 13,
                     fontWeight: 600,
                     flex: 'none',
@@ -84,8 +84,8 @@ export default function Testimonials() {
                   {t.initials}
                 </div>
                 <div>
-                  <div style={{ fontSize: 14, fontWeight: 600, color: '#fff' }}>{t.name}</div>
-                  <div style={{ fontSize: 12, color: '#868f97' }}>{t.role}</div>
+                  <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text)' }}>{t.name}</div>
+                  <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{t.role}</div>
                 </div>
               </div>
             </div>
@@ -97,7 +97,7 @@ export default function Testimonials() {
             bottom: 28,
             left: '50%',
             transform: 'translateX(-50%)',
-            color: '#868f97',
+            color: 'var(--text-muted)',
             fontSize: 11,
             lineHeight: 1.5,
             textAlign: 'center',

@@ -2,7 +2,7 @@ import { accentColor } from '../data'
 import { scrollToId } from '../useScrollStory'
 
 const cardShell: React.CSSProperties = {
-  background: '#191919',
+  background: 'var(--surface-2)',
   border: '1px solid rgba(255,255,255,0.08)',
   borderRadius: 14,
   boxShadow: 'rgba(0,0,0,0.8) 0px 0px 44px 0px',
@@ -65,7 +65,7 @@ export default function Hero() {
           style={{ position: 'absolute', top: '20%', left: '9%', transformStyle: 'preserve-3d' }}
         >
           <div className="fl-idle" style={{ ...cardShell, padding: '14px 16px', width: 184 }}>
-            <div style={{ color: '#868f97', fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+            <div style={{ color: 'var(--text-muted)', fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.08em' }}>
               BTC / USD
             </div>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, marginTop: 6 }}>
@@ -82,7 +82,7 @@ export default function Hero() {
           <div className="fl-idle" style={{ ...cardShell, padding: '14px 16px', width: 208 }}>
             <div
               style={{
-                color: '#868f97',
+                color: 'var(--text-muted)',
                 fontSize: 10,
                 textTransform: 'uppercase',
                 letterSpacing: '0.08em',
@@ -111,7 +111,7 @@ export default function Hero() {
           <div
             className="fl-idle"
             style={{
-              background: '#131313',
+              background: 'var(--surface)',
               border: '1px solid rgba(78,190,150,0.3)',
               borderRadius: 99,
               boxShadow: 'rgba(78,190,150,0.12) 0px 0px 20px 0px',
@@ -144,7 +144,7 @@ export default function Hero() {
               >
                 ORB
               </span>
-              <span style={{ color: '#868f97', fontSize: 10 }}>exécuté · 09:34</span>
+              <span style={{ color: 'var(--text-muted)', fontSize: 10 }}>exécuté · 09:34</span>
             </div>
             <div style={{ fontSize: 13, fontWeight: 500, marginTop: 8, lineHeight: 1.35 }}>
               Cassure détectée, position ouverte automatiquement.
@@ -162,11 +162,11 @@ export default function Hero() {
               display: 'inline-flex',
               alignItems: 'center',
               gap: 8,
-              background: '#191919',
+              background: 'var(--surface-2)',
               border: '1px solid rgba(255,255,255,0.10)',
               borderRadius: 99,
               padding: '6px 14px',
-              color: '#cccccc',
+              color: 'var(--slate-300)',
               fontSize: 12.5,
               marginBottom: 26,
               letterSpacing: '0.02em',
@@ -182,17 +182,17 @@ export default function Hero() {
               lineHeight: 0.98,
               margin: '0 auto',
               maxWidth: 840,
-              color: '#ffffff',
+              color: 'var(--text)',
             }}
           >
             Tradez avec <span style={{ color: accentColor }}>discipline</span>,<br />
             pas avec{' '}
-            <span style={{ color: '#868f97', textDecoration: 'line-through', textDecorationColor: 'rgba(255,255,255,0.3)' }}>
+            <span style={{ color: 'var(--text-muted)', textDecoration: 'line-through', textDecorationColor: 'rgba(255,255,255,0.3)' }}>
               émotion
             </span>
             .
           </h1>
-          <p style={{ color: '#cccccc', fontSize: 18, lineHeight: 1.5, maxWidth: 540, margin: '24px auto 0' }}>
+          <p style={{ color: 'var(--slate-300)', fontSize: 18, lineHeight: 1.5, maxWidth: 540, margin: '24px auto 0' }}>
             La suite d'outils qui transforme le trading impulsif en processus discipliné — taille de position,
             exécution automatisée et journal de performance.
           </p>
@@ -201,11 +201,11 @@ export default function Hero() {
               className="glow-hero"
               onClick={() => scrollToId('sc-showcase')}
               style={{
-                background: '#0b0b0b',
+                background: 'var(--bg)',
                 border: '1px solid rgba(255,255,255,0.14)',
                 borderRadius: 99,
                 padding: '12px 24px',
-                color: '#ffffff',
+                color: 'var(--text)',
                 fontFamily: 'inherit',
                 fontSize: 15,
                 fontWeight: 500,
@@ -217,7 +217,7 @@ export default function Hero() {
             <span
               className="link-accent"
               onClick={() => scrollToId('sc-solution')}
-              style={{ color: '#ffffff', fontSize: 15, fontWeight: 600, cursor: 'pointer' }}
+              style={{ color: 'var(--text)', fontSize: 15, fontWeight: 600, cursor: 'pointer' }}
             >
               Comment ça marche →
             </span>
@@ -235,14 +235,14 @@ export default function Hero() {
           flexDirection: 'column',
           alignItems: 'center',
           gap: 8,
-          color: '#868f97',
+          color: 'var(--text-muted)',
           fontSize: 11,
           letterSpacing: '0.12em',
           textTransform: 'uppercase',
         }}
       >
         Défilez
-        <span style={{ width: 1, height: 26, background: 'linear-gradient(#868f97,transparent)' }} />
+        <span style={{ width: 1, height: 26, background: 'linear-gradient(var(--text-muted),transparent)' }} />
       </div>
     </section>
   )

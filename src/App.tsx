@@ -18,7 +18,7 @@ import Footer from './components/Footer'
 const rootStyle: CSSProperties & { ['--accent']?: string } = {
   fontFamily: "'General Sans',ui-sans-serif,system-ui,-apple-system,sans-serif",
   background: 'transparent',
-  color: '#ffffff',
+  color: 'var(--text)',
   WebkitFontSmoothing: 'antialiased',
   fontFeatureSettings: "'ss01' on,'tnum' on",
   overflowX: 'hidden',

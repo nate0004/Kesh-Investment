@@ -1,6 +1,6 @@
 :root {
-  /* Accent palette mirrors the Claude Design `accent` enum (green | ember | signal). */
-  --accent: #4ebe96;
+  /* Aligne sur le KESH Design System : --brand est pilote par data-pole. */
+  --accent: var(--brand);
 }
 
 * {
@@ -13,12 +13,12 @@ html {
 
 body {
   margin: 0;
-  background: #0b0b0b;
+  background: var(--bg);
 }
 
 ::selection {
-  background: rgba(78, 190, 150, 0.3);
-  color: #ffffff;
+  background: var(--brand-glow);
+  color: var(--text);
 }
 
 @keyframes feyPulse {
@@ -42,11 +42,11 @@ body {
 
 /* ---- Hover behaviours (ported from the design's `style-hover` attributes) ---- */
 .nav-link {
-  color: #868f97;
+  color: var(--text-muted);
   transition: color 0.2s ease;
 }
 .nav-link:hover {
-  color: #ffffff;
+  color: var(--text);
 }
 
 .link-accent {

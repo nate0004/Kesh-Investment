@@ -16,16 +16,16 @@ export default function Footer() {
               width: 20,
               height: 20,
               borderRadius: 6,
-              background: 'linear-gradient(135deg,#4ebe96 0%,#1f5e48 120%)',
+              background: 'linear-gradient(135deg,var(--brand) 0%,var(--brand-strong) 120%)',
               boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.25)',
             }}
           />
-          <span style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.04em', color: '#fff' }}>KeshTrading</span>
-          <span style={{ color: '#868f97', fontSize: 13, marginLeft: 6 }}>Powered by Asalis Consulting · Pôle Finance</span>
+          <span style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.04em', color: 'var(--text)' }}>KeshTrading</span>
+          <span style={{ color: 'var(--text-muted)', fontSize: 13, marginLeft: 6 }}>Powered by Asalis Consulting · Pôle Finance</span>
         </div>
-        <span style={{ color: '#868f97', fontSize: 13 }}>© 2026 Asalis Consulting</span>
+        <span style={{ color: 'var(--text-muted)', fontSize: 13 }}>© 2026 Asalis Consulting</span>
       </div>
-      <p style={{ color: '#868f97', fontSize: 12, lineHeight: 1.55, margin: '18px 0 0', maxWidth: 820 }}>
+      <p style={{ color: 'var(--text-muted)', fontSize: 12, lineHeight: 1.55, margin: '18px 0 0', maxWidth: 820 }}>
         Le trading comporte un risque de perte en capital. Les performances passées ne préjugent pas des performances
         futures. KeshTrading fournit des outils, non des conseils en investissement.
       </p>

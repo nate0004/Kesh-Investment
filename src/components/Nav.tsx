@@ -39,15 +39,15 @@ export default function Nav() {
               width: 24,
               height: 24,
               borderRadius: 7,
-              background: 'linear-gradient(135deg,#4ebe96 0%,#1f5e48 120%)',
+              background: 'linear-gradient(135deg,var(--brand) 0%,var(--brand-strong) 120%)',
               boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.25)',
             }}
           />
           <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1 }}>
-            <span style={{ fontSize: 18, fontWeight: 600, letterSpacing: '-0.04em', color: '#ffffff' }}>
+            <span style={{ fontSize: 18, fontWeight: 600, letterSpacing: '-0.04em', color: 'var(--text)' }}>
               KeshTrading
             </span>
-            <span style={{ fontSize: 10, color: '#868f97', letterSpacing: '0.04em', marginTop: 3 }}>
+            <span style={{ fontSize: 10, color: 'var(--text-muted)', letterSpacing: '0.04em', marginTop: 3 }}>
               Powered by Asalis Consulting
             </span>
           </div>
@@ -71,11 +71,11 @@ export default function Nav() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 11, flex: 'none' }}>
           <span
             style={{
-              background: '#191919',
+              background: 'var(--surface-2)',
               border: '1px solid rgba(255,255,255,0.10)',
               borderRadius: 99,
               padding: '7px 13px',
-              color: '#cccccc',
+              color: 'var(--slate-300)',
               fontSize: 12.5,
               display: 'flex',
               alignItems: 'center',
@@ -97,11 +97,11 @@ export default function Nav() {
             className="glow-nav"
             onClick={() => scrollToId('sc-cta')}
             style={{
-              background: '#0b0b0b',
+              background: 'var(--bg)',
               border: '1px solid rgba(255,255,255,0.14)',
               borderRadius: 99,
               padding: '8px 17px',
-              color: '#ffffff',
+              color: 'var(--text)',
               fontFamily: 'inherit',
               fontSize: 14,
               fontWeight: 500,

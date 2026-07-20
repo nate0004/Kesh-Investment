@@ -11,3 +11,7 @@ dist-ssr
 *.tsbuildinfo
 vite.config.js
 vite.config.d.ts
+
+# Backups and temp files
+*.zip
+_tmp_check/

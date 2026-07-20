@@ -7,12 +7,12 @@ export type AccentKey = 'green' | 'ember' | 'signal'
 export const ACCENT: AccentKey = 'green'
 
 export const accentColor: string = {
-  green: '#4ebe96',
+  green: 'var(--brand)',
   ember: '#ffa16c',
   signal: '#479ffa',
 }[ACCENT]
 
-const up = '#4ebe96'
+const up = 'var(--brand)'
 const down = '#374a44'
 
 // Equity sparkline path (shared by hero card + showcase dashboard panel).
@@ -109,7 +109,7 @@ export const stats: Stat[] = [
     pre: '',
     suf: ' %',
     display: '0 %',
-    color: '#ffffff',
+    color: 'var(--text)',
     label: 'Win rate moyen',
     note: 'sur les comptes journalisés',
   },
@@ -119,7 +119,7 @@ export const stats: Stat[] = [
     pre: '',
     suf: '',
     display: '0',
-    color: '#ffffff',
+    color: 'var(--text)',
     label: 'R:R moyen',
     note: 'risque pour rendement',
   },
@@ -129,7 +129,7 @@ export const stats: Stat[] = [
     pre: '',
     suf: '',
     display: '0',
-    color: '#ffffff',
+    color: 'var(--text)',
     label: 'Trades journalisés',
     note: 'analysés et catégorisés',
   },
@@ -139,7 +139,7 @@ export const stats: Stat[] = [
     pre: '+',
     suf: ' %',
     display: '0 %',
-    color: '#4ebe96',
+    color: 'var(--brand)',
     label: 'Performance',
     note: 'courbe de capital cumulée',
   },

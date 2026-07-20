@@ -21,9 +21,9 @@ const TICKERS = [
   'XAU/USD',
 ]
 
-const UP = '#4ebe96'
-const DOWN = '#e5484d'
-const LABEL = '#868f97' // matches the site's secondary text colour
+const UP = 'var(--brand)'
+const DOWN = 'var(--danger)'
+const LABEL = 'var(--text-muted)' // matches the site's secondary text colour
 
 const CELL_W = 150
 const CELL_H = 84

@@ -37,7 +37,7 @@ export default function CapitalFlowMap() {
     const accentVar = getComputedStyle(document.documentElement)
       .getPropertyValue('--accent')
       .trim()
-    const [ar, ag, ab] = hexToRgb(accentVar || '#4ebe96')
+    const [ar, ag, ab] = hexToRgb(accentVar || 'var(--brand)')
     const accent = (a: number) => `rgba(${ar},${ag},${ab},${a})`
 
     let W = 0
@@ -198,7 +198,7 @@ export default function CapitalFlowMap() {
   }, [])
 
   return (
-    <div style={{ position: 'fixed', inset: 0, zIndex: -1, overflow: 'hidden', background: '#0b0b0b' }}>
+    <div style={{ position: 'fixed', inset: 0, zIndex: -1, overflow: 'hidden', background: 'var(--bg)' }}>
       <canvas ref={canvasRef} style={{ display: 'block', width: '100%', height: '100%' }} />
       {/* Legibility overlays — gentle vertical wash + edge vignette. */}
       <div

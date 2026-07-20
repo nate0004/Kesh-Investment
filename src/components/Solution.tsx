@@ -3,7 +3,7 @@ import { accentColor } from '../data'
 const chip: React.CSSProperties = {
   background: 'rgba(255,255,255,0.04)',
   border: '1px solid rgba(255,255,255,0.10)',
-  color: '#cccccc',
+  color: 'var(--slate-300)',
   borderRadius: 99,
   padding: '8px 16px',
   fontSize: 13,
@@ -30,13 +30,13 @@ export default function Solution() {
       </div>
       <h2
         className="rv"
-        style={{ fontSize: 46, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.06, margin: 0, color: '#ffffff' }}
+        style={{ fontSize: 46, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.06, margin: 0, color: 'var(--text)' }}
       >
         La plupart des traders perdent par <span style={{ color: accentColor }}>manque de méthode</span>.
       </h2>
       <p
         className="rv"
-        style={{ color: '#868f97', fontSize: 17, lineHeight: 1.55, maxWidth: 560, margin: '20px auto 0' }}
+        style={{ color: 'var(--text-muted)', fontSize: 17, lineHeight: 1.55, maxWidth: 560, margin: '20px auto 0' }}
       >
         KeshTrading réunit trois modules en un seul processus discipliné : calculer le risque, exécuter sans émotion,
         analyser pour progresser.

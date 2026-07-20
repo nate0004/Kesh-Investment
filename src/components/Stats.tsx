@@ -66,7 +66,7 @@ export default function Stats() {
         </div>
         <h2
           className="rv"
-          style={{ fontSize: 46, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.05, margin: '0 0 48px', maxWidth: 680, color: '#ffffff' }}
+          style={{ fontSize: 46, fontWeight: 700, letterSpacing: '-0.07em', lineHeight: 1.05, margin: '0 0 48px', maxWidth: 680, color: 'var(--text)' }}
         >
           Des décisions guidées par la <span style={{ color: accentColor }}>donnée</span>, pas par l'instinct.
         </h2>
@@ -76,7 +76,7 @@ export default function Stats() {
               key={s.label}
               className="stat-card"
               style={{
-                background: '#191919',
+                background: 'var(--surface-2)',
                 border: '1px solid rgba(255,255,255,0.06)',
                 borderRadius: 16,
                 boxShadow: 'rgba(0,0,0,0.5) 0px 0px 35px 0px',
@@ -93,12 +93,12 @@ export default function Stats() {
               >
                 {s.display}
               </div>
-              <div style={{ color: '#ffffff', fontSize: 15, fontWeight: 600, marginTop: 14 }}>{s.label}</div>
-              <div style={{ color: '#868f97', fontSize: 13, lineHeight: 1.45, marginTop: 4 }}>{s.note}</div>
+              <div style={{ color: 'var(--text)', fontSize: 15, fontWeight: 600, marginTop: 14 }}>{s.label}</div>
+              <div style={{ color: 'var(--text-muted)', fontSize: 13, lineHeight: 1.45, marginTop: 4 }}>{s.note}</div>
             </div>
           ))}
         </div>
-        <p className="rv" style={{ color: '#868f97', fontSize: 12, lineHeight: 1.5, margin: '28px 0 0', maxWidth: 620 }}>
+        <p className="rv" style={{ color: 'var(--text-muted)', fontSize: 12, lineHeight: 1.5, margin: '28px 0 0', maxWidth: 620 }}>
           Chiffres illustratifs. Le trading comporte un risque de perte en capital ; les performances passées ne
           préjugent pas des performances futures.
         </p>
